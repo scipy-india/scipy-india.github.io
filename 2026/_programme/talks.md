@@ -110,7 +110,7 @@ Bridging Variational Priors and Deep Networks: Convex Regularisation for Image D
 :margin: 0 2 0 0
 
 :::{grid-item}
-```{image} _static/speakers/placeholder.svg
+```{image} _static/speakers/DB3D8L.jpg
 :alt: Saket Choudhary
 ```
 :::
@@ -136,7 +136,7 @@ National surveys of India for one and all: laptop-scale analysis of India's surv
 :::
 
 :::{grid-item}
-```{image} _static/speakers/placeholder.svg
+```{image} _static/speakers/S9G877.jpg
 :alt: Arkadip Maitra
 ```
 :::

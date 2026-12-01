@@ -16,7 +16,7 @@
 :::
 
 :::{grid-item}
-```{image} _static/speakers/placeholder.svg
+```{image} _static/speakers/R77ZHN.jpg
 :alt: Anuj Kumar Singh
 ```
 :::
@@ -82,7 +82,7 @@ Asking "What If?": Hands-on Causal Analysis with pgmpy
 :::
 
 :::{grid-item}
-```{image} _static/speakers/placeholder.svg
+```{image} _static/speakers/KZVZFB.jpg
 :alt: Prakash Karekar
 ```
 :::

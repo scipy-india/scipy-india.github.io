@@ -10,7 +10,7 @@
 :margin: 0 2 0 0
 
 :::{grid-item}
-```{image} _static/speakers/placeholder.svg
+```{image} _static/speakers/WL8HLH.jpg
 :alt: Saswat Susmoy
 ```
 :::
@@ -50,13 +50,13 @@ Graph Neural Networks for High-Resolution Weather Prediction: Inside Neural-LAM
 :margin: 0 2 0 0
 
 :::{grid-item}
-```{image} _static/speakers/placeholder.svg
+```{image} _static/speakers/NGU3KU.jpg
 :alt: Piyush Panwar
 ```
 :::
 
 :::{grid-item}
-```{image} _static/speakers/placeholder.svg
+```{image} _static/speakers/WE3VLD.jpg
 :alt: Anup Sharma
 ```
 :::
@@ -76,7 +76,7 @@ Exploring Inference-Time Techniques for Child Speech Recognition
 :margin: 0 2 0 0
 
 :::{grid-item}
-```{image} _static/speakers/placeholder.svg
+```{image} _static/speakers/KAMJQH.jpg
 :alt: Neegar Naushaba Iqbal
 ```
 :::
