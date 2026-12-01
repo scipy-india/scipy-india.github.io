@@ -27,6 +27,8 @@ Please keep an eye out on this page for the schedule announcement!
 :heading-level: 5
 ```
 
+[*“18 years of SciPy: Building Trust, Community, and Open Source in the Age of AI”*]{.sci-keynote-title}
+
 Dharhas Pothina is the CTO at OpenTeams, where he helps organizations own their AI future using open source solutions. He also leads the development teams for the Nebari, Conda-Store and Ragna open source projects and is on the steering committee for the HoloViz suite of data visualization tools.
 
 His background includes expertise in AI, computational modeling, big data/high performance computing, visualization and geospatial analysis. Prior to his current position he was the CTO at Quansight, a technology firm focussed on sustaining and building the open source PyData and Scientific Python ecosystem. His background includes 15 years in state and federal research labs where he led large multi-disciplinary, multi-agency research programs.
