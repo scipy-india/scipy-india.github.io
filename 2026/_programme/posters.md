@@ -150,7 +150,7 @@ Megawatts and Magnitudes: An Open Python Model of What Orbital AI Data Centres C
 ::::
 
 **Aryaman Bahl, Tanisha Pal**\
-Do CRISPR Knockdowns Change the Shape of Cells? Testing Topological Claims in Single-Cell Data
+Testing Topological Claims in Single-Cell Perturbation Data
 :::::
 
 ::::::
