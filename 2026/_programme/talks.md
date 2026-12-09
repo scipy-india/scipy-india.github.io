@@ -348,7 +348,7 @@ cppjit: Accelerating Python using C++
 ::::
 
 **Agriya Khetarpal**\
-Aboard the Ship of Theseus: the story of SciPy's voyage to WebAssembly
+Aboard the Ship of Theseus: SciPy's voyage to WebAssembly
 :::::
 
 ::::::
