@@ -11,9 +11,9 @@ description: Tickets for the SciPy India 2026 Conference are now on sale on Konf
 
 Registration for the SciPy India 2026 Conference is open! Tickets are on sale on [KonfHub](https://konfhub.com/scipy-india-2026) for the workshops on Saturday, 19th December 2026, the conference day on Sunday, 20th December 2026, or both, at IIT Madras, Chennai.
 
-```{button-link} https://konfhub.com/scipy-india-2026
+```{button-ref} /register
+:ref-type: doc
 :color: primary
-:class: sci-new-tab
 
 Buy your tickets
 ```

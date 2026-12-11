@@ -135,7 +135,7 @@ html_favicon = "_static/logo.svg"
 html_theme_options = {
     "announcement": (
         "Workshop tickets are sold out! Late bird tickets for the conference day are on sale until 18th December. "
-        '<a href="https://konfhub.com/scipy-india-2026" target="_blank" rel="noopener">Get your ticket</a>'
+        f'<a href="{site_baseurl}register.html">Get your ticket</a>'
     ),
     "logo": {
         "image_light": "_static/logo.svg",

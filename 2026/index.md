@@ -14,10 +14,11 @@ Indian Institute of Technology Madras, Chennai 600036, Tamil Nadu, India
 
 :::{div} sci-hero-buttons
 
-```{button-link} https://konfhub.com/scipy-india-2026
+```{button-ref} register
+:ref-type: myst
 :color: primary
 :shadow:
-:class: sci-new-tab sci-hero-cta
+:class: sci-hero-cta
 
 Get your ticket! {octicon}`arrow-right`
 ```
@@ -227,9 +228,9 @@ Tickets are now on sale on KonfHub. Please see the [registration page](register)
 
 **Please note that tickets are non-refundable and cannot be transferred to another person. All ticket sales are final. We have limited spots available, so please book early to secure your attendance.**
 
-```{button-link} https://konfhub.com/scipy-india-2026
+```{button-ref} /register
+:ref-type: doc
 :color: primary
-:class: sci-new-tab
 
 Buy your tickets
 ```

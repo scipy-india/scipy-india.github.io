@@ -21,9 +21,9 @@ We will publish the schedule, with the time and room of each session, in early D
 
 Thank you to everyone who sent us a proposal. We received far more than two days can hold, and choosing among them was the hardest part of organising this conference so far!
 
-```{button-link} https://konfhub.com/scipy-india-2026
+```{button-ref} /register
+:ref-type: doc
 :color: primary
-:class: sci-new-tab
 
 Buy your tickets
 ```

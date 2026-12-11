@@ -1,3 +1,5 @@
+{# Every page sends people to the registration page first. From there, the
+button goes on to KonfHub. #} {% if pagename == "register" %}
 <a
   class="sci-nav-tickets"
   href="https://konfhub.com/scipy-india-2026"
@@ -5,3 +7,6 @@
   rel="noopener"
   >Get tickets!</a
 >
+{% else %}
+<a class="sci-nav-tickets" href="{{ pathto('register') }}">Get tickets!</a>
+{% endif %}
