@@ -11,6 +11,8 @@ description: Dharhas Pothina, CTO at OpenTeams, is a keynote speaker at the SciP
 
 We are excited to announce Dharhas Pothina, CTO at OpenTeams, as a **keynote speaker** at the SciPy India 2026 Conference!
 
+The keynote is titled **18 years of SciPy: Building Trust, Community, and Open Source in the Age of AI**.
+
 ```{image} ../_static/speakers/dharhas-pothina.jpg
 :alt: Dharhas Pothina
 :width: 320px
