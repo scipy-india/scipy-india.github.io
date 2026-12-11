@@ -153,9 +153,9 @@ The call for proposals closed on 1st November 2026, and the selected talks, work
 :::{grid-item-card}
 :img-top: _static/speakers/dharhas-pothina.jpg
 :img-alt: Dharhas Pothina
-:link: keynote-presentations
-:link-type: ref
-:link-alt: Read about Dharhas Pothina on the programme page
+:link: news/2026-11-10-keynote-dharhas-pothina
+:link-type: doc
+:link-alt: Read about Dharhas Pothina and the keynote
 :text-align: center
 
 **Dharhas Pothina**\
@@ -168,9 +168,9 @@ CTO, OpenTeams
 :::{grid-item-card}
 :img-top: _static/speakers/venkatesh-raghavan.jpg
 :img-alt: Venkatesh Raghavan
-:link: keynote-presentations
-:link-type: ref
-:link-alt: Read about Venkatesh Raghavan on the programme page
+:link: news/2026-11-12-keynote-venkatesh-raghavan
+:link-type: doc
+:link-alt: Read about Venkatesh Raghavan and the keynote
 :text-align: center
 
 **Venkatesh Raghavan**\
@@ -183,9 +183,9 @@ Professor Emeritus, Osaka Metropolitan University
 :::{grid-item-card}
 :img-top: _static/speakers/usha-rengaraju.jpg
 :img-alt: Usha Rengaraju
-:link: keynote-presentations
-:link-type: ref
-:link-alt: Read about Usha Rengaraju on the programme page
+:link: news/2026-11-25-keynote-usha-rengaraju
+:link-type: doc
+:link-alt: Read about Usha Rengaraju and the keynote
 :text-align: center
 
 **Usha Rengaraju**\
@@ -284,6 +284,8 @@ We are committed to providing a safe and welcoming environment for all attendees
 +----------------------------------------------------+---------------------------------------+
 | Programme announcement                             | November 2026                         |
 +----------------------------------------------------+---------------------------------------+
+| Schedule                                           | Published                             |
++----------------------------------------------------+---------------------------------------+
 | Workshops at the Department of Physics, IIT Madras | Saturday 19 December 2026             |
 +----------------------------------------------------+---------------------------------------+
 | Conference day at the IC&SR Building, IIT Madras   | Sunday 20 December 2026               |
@@ -295,8 +297,6 @@ We are committed to providing a safe and welcoming environment for all attendees
 % Held-back rows, waiting on a decision:
 %
 % If the guest houses or a hotel block booking come through:
-| Schedule                                           | Published                             |
-+----------------------------------------------------+---------------------------------------+
 % Accommodation block booking | To be announced | To be announced
 %
 % If we collect these separately from the registration form:

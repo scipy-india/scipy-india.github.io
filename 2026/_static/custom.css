@@ -591,10 +591,6 @@ html[data-theme="dark"]
   margin-top: auto;
 }
 
-.bd-content .sci-keynote-title {
-  color: var(--pst-color-primary);
-}
-
 /* Let the content run the full width of the page, in line with the header. */
 .bd-main .bd-content .bd-article-container {
   max-width: none;
