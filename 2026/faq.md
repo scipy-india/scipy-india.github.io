@@ -22,7 +22,7 @@ Nope! The conference is open to anyone, whether in academia, industry, or indepe
 
 :::{dropdown} Can I attend just one day of the conference?
 
-Yes. We sell a single-day ticket for the workshop day on Saturday, a ticket for the conference day on Sunday, and a combined ticket for both days. See [registration](register).
+Yes. We sell a single-day ticket for the workshop day on Saturday, a ticket for the conference day on Sunday, and a combined ticket for both days. Tickets for the workshop day and for both days are now sold out. See [registration](register).
 :::
 
 :::{dropdown} When does the registration open?
@@ -37,7 +37,7 @@ The conference is conducted in English. All sessions, including talks, workshops
 
 :::{dropdown} What time does each day start and finish?
 
-You may plan for a full working day on both days. The conference will start in the morning at 08:30 AM IST and finish in the evening at 06:00 PM IST. The exact schedule will be published on the [programme page](programme) once it is finalised.
+You may plan for a full working day on both days. The conference will start in the morning at 08:30 AM IST and finish in the evening at 06:00 PM IST. The exact times and rooms are on the [programme page](programme).
 :::
 
 :::{dropdown} Is food included?
@@ -70,7 +70,7 @@ We are still working this out and will update this answer once it is decided. If
 ## Tickets
 
 :::{dropdown} How much is a ticket?
-Regular tickets are ₹999 for a single day and ₹1,699 for both days, and student tickets are ₹699 and ₹1,199. The full price table, including corporate and contributor tickets, is on the [registration page](register). GST and platform fees are added at checkout. Early bird tickets are sold out. Regular prices apply until 8th December, and late bird prices from 9th to 18th December. We are keeping prices low to make the conference accessible.
+Late bird tickets for the conference day are ₹1,499, and student tickets are ₹699. They are on sale until 18th December. Tickets for the workshop day and for both days are sold out. The full price table, including corporate tickets, is on the [registration page](register). GST and platform fees are added at checkout. We are keeping prices low to make the conference accessible.
 :::
 
 :::{dropdown} What does a ticket cover?
@@ -104,7 +104,7 @@ It depends on the workshop. All workshops will state their prerequisites and ski
 :::
 
 :::{dropdown} Can I attend the workshops without attending the conference day?
-Yes. A workshop-day ticket covers Saturday on its own.
+Yes. A workshop-day ticket covers Saturday on its own. Workshop-day tickets are now sold out.
 :::
 
 ## Watching online

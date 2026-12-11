@@ -497,7 +497,8 @@ html[data-theme="dark"] .bd-content .sci-btn-sponsor {
   white-space: nowrap;
 }
 
-.sci-nav-tickets:hover {
+a.sci-nav-tickets:hover,
+a.sci-nav-tickets:visited:hover {
   background: var(--pst-color-primary-highlight, var(--pst-color-primary));
   color: var(--pst-color-primary-highlight-text, #fff);
   text-decoration: none;
@@ -591,6 +592,30 @@ html[data-theme="dark"]
   margin-top: auto;
 }
 
-.bd-content .sci-keynote-title {
-  color: var(--pst-color-primary);
+/* Let the content run the full width of the page, in line with the header. */
+.bd-main .bd-content .bd-article-container {
+  max-width: none;
+}
+
+/* Without a left sidebar, start the content at the navbar logo's left edge. */
+.bd-sidebar-primary.hide-on-wide
+  + .bd-main
+  .bd-content
+  .bd-article-container
+  .bd-article {
+  padding-left: 0;
+}
+
+/* The pretalx schedule scrolls the window when a day tab is selected, but
+   only if no ancestor sets overflow. The theme's article container does. */
+.bd-main .bd-content .bd-article-container:has(.sci-schedule) {
+  overflow-x: visible;
+}
+
+.sci-schedule {
+  --pretalx-sticky-top-offset: var(--pst-header-height);
+  margin: 1.5rem 0;
+  border-radius: 0.5rem;
+  /* clip keeps the day tabs sticky, hidden would not */
+  overflow: clip;
 }

@@ -11,9 +11,9 @@ description: Tickets for the SciPy India 2026 Conference are now on sale on Konf
 
 Registration for the SciPy India 2026 Conference is open! Tickets are on sale on [KonfHub](https://konfhub.com/scipy-india-2026) for the workshops on Saturday, 19th December 2026, the conference day on Sunday, 20th December 2026, or both, at IIT Madras, Chennai.
 
-```{button-link} https://konfhub.com/scipy-india-2026
+```{button-ref} /register
+:ref-type: doc
 :color: primary
-:class: sci-new-tab
 
 Buy your tickets
 ```
@@ -21,6 +21,8 @@ Buy your tickets
 ## Early bird prices
 
 **Update, 14th November 2026:** early bird tickets are sold out. Regular tickets are now on sale, and the current prices are on the [registration page](../register).
+
+**Update, 9th December 2026:** [workshop and both-day tickets are sold out](2026-12-09-workshops-sold-out.md). Late bird tickets for the conference day are on sale until 18th December.
 
 Early bird tickets start at **₹699** for a single day and **₹1,199** for both days, and students pay the same. These prices are available until **19th October 2026**, and the number of tickets is limited, so please book early.
 

@@ -109,7 +109,7 @@ html_context = {
         },
     ],
 }
-exclude_patterns = ["_build", "_programme", "Thumbs.db", ".DS_Store", "README.md"]
+exclude_patterns = ["_build", "Thumbs.db", ".DS_Store", "README.md"]
 html_show_sourcelink = False
 
 html_sidebars = {
@@ -134,8 +134,8 @@ html_favicon = "_static/logo.svg"
 
 html_theme_options = {
     "announcement": (
-        "Early bird tickets are sold out! Regular tickets are now on sale. "
-        '<a href="https://konfhub.com/scipy-india-2026" target="_blank" rel="noopener">Get your ticket</a>'
+        "Workshop tickets are sold out! Late bird tickets for the conference day are on sale until 18th December. "
+        f'<a href="{site_baseurl}register.html">Get your ticket</a>'
     ),
     "logo": {
         "image_light": "_static/logo.svg",

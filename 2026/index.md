@@ -14,12 +14,21 @@ Indian Institute of Technology Madras, Chennai 600036, Tamil Nadu, India
 
 :::{div} sci-hero-buttons
 
-```{button-link} https://konfhub.com/scipy-india-2026
+```{button-ref} register
+:ref-type: myst
 :color: primary
 :shadow:
-:class: sci-new-tab sci-hero-cta
+:class: sci-hero-cta
 
 Get your ticket! {octicon}`arrow-right`
+```
+
+```{button-ref} programme
+:ref-type: myst
+:color: secondary
+:shadow:
+
+{octicon}`calendar` Programme
 ```
 
 ```{button-ref} sponsor
@@ -91,14 +100,14 @@ We are elated to announce the **fourteenth edition** of the convening of scienti
 :link: register
 :link-type: doc
 
-Tickets are now on sale on KonfHub. Early bird tickets are sold out, and regular prices apply until 8th December.
+Tickets are on sale on KonfHub. Workshop and both-day tickets are sold out, and late bird tickets for the conference day are on sale until 18th December.
 :::
 
 :::{grid-item-card} {octicon}`calendar;1.1em` Programme
 :link: programme
 :link-type: doc
 
-Workshops on 19th December and the conference on 20th December, all in English. The selected talks, workshops, and posters are out, and the session times will follow in early December.
+Workshops on 19th December and the conference on 20th December, all in English. The selected talks, workshops, and posters are out.
 :::
 
 :::{grid-item-card} {octicon}`location;1.1em` Venue and travel
@@ -133,7 +142,7 @@ Now closed. Thank you to everyone who sent us a proposal! The selected sessions 
 
 Previous editions of the SciPy India conference ran from 2009 to 2021, at venues all across the country and consistently several times at the Indian Institute of Technology Bombay. We are pleased that 2026 is the first time the conference is being organised since 2021, and that it will be our first time in Chennai.
 
-The call for proposals closed on 1st November 2026, and the selected talks, workshops, and posters are now on the [programme](programme) page. We will publish the session times in early December 2026.
+The call for proposals closed on 1st November 2026, and the selected talks, workshops, and posters are now on the [programme](programme) page, along with the schedule.
 
 ## Keynotes
 
@@ -144,9 +153,9 @@ The call for proposals closed on 1st November 2026, and the selected talks, work
 :::{grid-item-card}
 :img-top: _static/speakers/dharhas-pothina.jpg
 :img-alt: Dharhas Pothina
-:link: keynote-presentations
-:link-type: ref
-:link-alt: Read about Dharhas Pothina on the programme page
+:link: news/2026-11-10-keynote-dharhas-pothina
+:link-type: doc
+:link-alt: Read about Dharhas Pothina and the keynote
 :text-align: center
 
 **Dharhas Pothina**\
@@ -159,9 +168,9 @@ CTO, OpenTeams
 :::{grid-item-card}
 :img-top: _static/speakers/venkatesh-raghavan.jpg
 :img-alt: Venkatesh Raghavan
-:link: keynote-presentations
-:link-type: ref
-:link-alt: Read about Venkatesh Raghavan on the programme page
+:link: news/2026-11-12-keynote-venkatesh-raghavan
+:link-type: doc
+:link-alt: Read about Venkatesh Raghavan and the keynote
 :text-align: center
 
 **Venkatesh Raghavan**\
@@ -174,9 +183,9 @@ Professor Emeritus, Osaka Metropolitan University
 :::{grid-item-card}
 :img-top: _static/speakers/usha-rengaraju.jpg
 :img-alt: Usha Rengaraju
-:link: keynote-presentations
-:link-type: ref
-:link-alt: Read about Usha Rengaraju on the programme page
+:link: news/2026-11-25-keynote-usha-rengaraju
+:link-type: doc
+:link-alt: Read about Usha Rengaraju and the keynote
 :text-align: center
 
 **Usha Rengaraju**\
@@ -219,7 +228,7 @@ Five workshops are on the [programme](programme) page, including an invited work
 % - Five-minute Lightning talks/three-minute theses session (planning ongoing)
 % - Poster session
 
-Three keynotes, 16 talks, and a poster session. The selected sessions are on the [programme](programme) page, and the session times will follow in early December.
+Three keynotes, 16 talks, and a poster session. The selected sessions are on the [programme](programme) page.
 
 ## Registration
 
@@ -227,9 +236,9 @@ Tickets are now on sale on KonfHub. Please see the [registration page](register)
 
 **Please note that tickets are non-refundable and cannot be transferred to another person. All ticket sales are final. We have limited spots available, so please book early to secure your attendance.**
 
-```{button-link} https://konfhub.com/scipy-india-2026
+```{button-ref} /register
+:ref-type: doc
 :color: primary
-:class: sci-new-tab
 
 Buy your tickets
 ```
@@ -269,9 +278,13 @@ We are committed to providing a safe and welcoming environment for all attendees
 +----------------------------------------------------+-------------------+-------------------+
 | Early bird tickets                                 | Sold out                              |
 +----------------------------------------------------+---------------------------------------+
-| Regular ticket prices end                          | 8th December 2026                     |
+| Workshop and both-day tickets                      | Sold out                              |
++----------------------------------------------------+---------------------------------------+
+| Late bird tickets for the conference day           | Until 18th December 2026              |
 +----------------------------------------------------+---------------------------------------+
 | Programme announcement                             | November 2026                         |
++----------------------------------------------------+---------------------------------------+
+| Schedule                                           | Published                             |
 +----------------------------------------------------+---------------------------------------+
 | Workshops at the Department of Physics, IIT Madras | Saturday 19 December 2026             |
 +----------------------------------------------------+---------------------------------------+
