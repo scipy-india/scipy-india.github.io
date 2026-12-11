@@ -17,6 +17,8 @@ Our third keynote speaker is {doc}`Usha Rengaraju </news/2026-11-25-keynote-usha
 
 We will publish the schedule, with the time and room of each session, in early December.
 
+**Update, 11th December 2026:** {doc}`the schedule is out </news/2026-12-11-schedule-published>`, and it is on the {doc}`programme page </programme>`.
+
 Thank you to everyone who sent us a proposal. We received far more than two days can hold, and choosing among them was the hardest part of organising this conference so far!
 
 ```{button-link} https://konfhub.com/scipy-india-2026
