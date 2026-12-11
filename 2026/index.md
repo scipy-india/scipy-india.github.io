@@ -98,7 +98,7 @@ Tickets are now on sale on KonfHub. Early bird tickets are sold out, and regular
 :link: programme
 :link-type: doc
 
-Workshops on 19th December and the conference on 20th December, all in English. The selected talks, workshops, and posters are out, and the session times will follow in early December.
+Workshops on 19th December and the conference on 20th December, all in English. The selected talks, workshops, and posters are out.
 :::
 
 :::{grid-item-card} {octicon}`location;1.1em` Venue and travel
@@ -133,7 +133,7 @@ Now closed. Thank you to everyone who sent us a proposal! The selected sessions 
 
 Previous editions of the SciPy India conference ran from 2009 to 2021, at venues all across the country and consistently several times at the Indian Institute of Technology Bombay. We are pleased that 2026 is the first time the conference is being organised since 2021, and that it will be our first time in Chennai.
 
-The call for proposals closed on 1st November 2026, and the selected talks, workshops, and posters are now on the [programme](programme) page. We will publish the session times in early December 2026.
+The call for proposals closed on 1st November 2026, and the selected talks, workshops, and posters are now on the [programme](programme) page, along with the schedule.
 
 ## Keynotes
 
@@ -219,7 +219,7 @@ Five workshops are on the [programme](programme) page, including an invited work
 % - Five-minute Lightning talks/three-minute theses session (planning ongoing)
 % - Poster session
 
-Three keynotes, 16 talks, and a poster session. The selected sessions are on the [programme](programme) page, and the session times will follow in early December.
+Three keynotes, 16 talks, and a poster session. The selected sessions are on the [programme](programme) page.
 
 ## Registration
 
@@ -284,6 +284,8 @@ We are committed to providing a safe and welcoming environment for all attendees
 % Held-back rows, waiting on a decision:
 %
 % If the guest houses or a hotel block booking come through:
+| Schedule                                           | Published                             |
++----------------------------------------------------+---------------------------------------+
 % Accommodation block booking | To be announced | To be announced
 %
 % If we collect these separately from the registration form:

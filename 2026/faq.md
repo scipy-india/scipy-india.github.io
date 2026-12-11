@@ -37,7 +37,7 @@ The conference is conducted in English. All sessions, including talks, workshops
 
 :::{dropdown} What time does each day start and finish?
 
-You may plan for a full working day on both days. The conference will start in the morning at 08:30 AM IST and finish in the evening at 06:00 PM IST. The exact schedule will be published on the [programme page](programme) once it is finalised.
+You may plan for a full working day on both days. The conference will start in the morning at 08:30 AM IST and finish in the evening at 06:00 PM IST. The exact times and rooms are on the [programme page](programme).
 :::
 
 :::{dropdown} Is food included?

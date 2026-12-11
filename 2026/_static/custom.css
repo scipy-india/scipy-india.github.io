@@ -594,3 +594,17 @@ html[data-theme="dark"]
 .bd-content .sci-keynote-title {
   color: var(--pst-color-primary);
 }
+
+/* The pretalx schedule scrolls the window when a day tab is selected, but
+   only if no ancestor sets overflow. The theme's article container does. */
+.bd-main .bd-content .bd-article-container:has(.sci-schedule) {
+  overflow-x: visible;
+}
+
+.sci-schedule {
+  --pretalx-sticky-top-offset: var(--pst-header-height);
+  margin: 1.5rem 0;
+  border-radius: 0.5rem;
+  /* clip keeps the day tabs sticky, hidden would not */
+  overflow: clip;
+}
