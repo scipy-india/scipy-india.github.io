@@ -595,6 +595,20 @@ html[data-theme="dark"]
   color: var(--pst-color-primary);
 }
 
+/* Let the content run the full width of the page, in line with the header. */
+.bd-main .bd-content .bd-article-container {
+  max-width: none;
+}
+
+/* Without a left sidebar, start the content at the navbar logo's left edge. */
+.bd-sidebar-primary.hide-on-wide
+  + .bd-main
+  .bd-content
+  .bd-article-container
+  .bd-article {
+  padding-left: 0;
+}
+
 /* The pretalx schedule scrolls the window when a day tab is selected, but
    only if no ancestor sets overflow. The theme's article container does. */
 .bd-main .bd-content .bd-article-container:has(.sci-schedule) {
