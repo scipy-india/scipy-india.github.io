@@ -11,6 +11,10 @@ This is the schedule for both days of the conference. All times are in Indian St
 If the schedule does not load below, you can [open it on pretalx](https://cfp.scipy.in/scipy-india-2026/schedule/).
 
 ```{raw} html
+<div class="sci-schedule-view" role="group" aria-label="Schedule layout">
+  <button type="button" data-format="list" aria-pressed="true">List</button>
+  <button type="button" data-format="grid" aria-pressed="false">Grid</button>
+</div>
 <div class="sci-schedule">
   <pretalx-schedule
     event-url="https://cfp.scipy.in/scipy-india-2026/"
@@ -27,5 +31,26 @@ If the schedule does not load below, you can [open it on pretalx](https://cfp.sc
     </div>
   </noscript>
 </div>
+<script>
+  (() => {
+    const widget = document.querySelector("pretalx-schedule");
+    // On a narrow screen the schedule only draws a list. It decides that from the
+    // body's width on every resize event, and a phone fires those whenever its
+    // address bar hides or shows. For a grid on a phone, the body is made wide
+    // while such an event is handled and put back before the next paint. This
+    // listener has to be the first one on the page, hence its place here.
+    let restore = null;
+    window.addEventListener("resize", () => {
+      if (restore !== null || widget.getAttribute("format") !== "grid" || window.innerWidth > 710) return;
+      const before = document.body.style.minWidth;
+      document.body.style.minWidth = "1024px";
+      restore = requestAnimationFrame(() => {
+        document.body.style.minWidth = before;
+        restore = null;
+      });
+    });
+  })();
+</script>
 <script type="text/javascript" src="https://cfp.scipy.in/scipy-india-2026/widgets/schedule.js" async></script>
+<script src="_static/schedule-view.js" defer></script>
 ```

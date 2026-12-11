@@ -619,3 +619,41 @@ html[data-theme="dark"]
   /* clip keeps the day tabs sticky, hidden would not */
   overflow: clip;
 }
+
+/* The grid is wider than the page, so it scrolls sideways inside its panel. */
+.sci-schedule.sci-schedule--grid {
+  overflow-x: auto;
+}
+
+.sci-schedule-view {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1.5rem;
+}
+
+.sci-schedule-view + .sci-schedule {
+  margin-top: 0.75rem;
+}
+
+.sci-schedule-view button {
+  padding: 0.3rem 0.9rem;
+  border: 1px solid var(--pst-color-primary);
+  background: transparent;
+  color: var(--pst-color-primary);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sci-schedule-view button:first-child {
+  border-radius: 0.25rem 0 0 0.25rem;
+}
+
+.sci-schedule-view button:last-child {
+  margin-left: -1px;
+  border-radius: 0 0.25rem 0.25rem 0;
+}
+
+.sci-schedule-view button[aria-pressed="true"] {
+  background: var(--pst-color-primary);
+  color: var(--pst-color-primary-text, #fff);
+}
