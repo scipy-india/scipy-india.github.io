@@ -23,6 +23,14 @@ Indian Institute of Technology Madras, Chennai 600036, Tamil Nadu, India
 Get your ticket! {octicon}`arrow-right`
 ```
 
+```{button-ref} programme
+:ref-type: myst
+:color: secondary
+:shadow:
+
+{octicon}`calendar` Programme
+```
+
 ```{button-ref} sponsor
 :ref-type: myst
 :color: primary
