@@ -6,7 +6,7 @@ myst:
 
 # Registrations
 
-Tickets for the SciPy India 2026 Conference are now on sale on KonfHub. Tickets are required for in-person attendance, and we have a limited number of them available, so please book early to secure your spot!
+Tickets for the conference day of the SciPy India 2026 Conference, Sunday, 20th December, are on sale on KonfHub. Tickets for the workshop day and for both days are **sold out**. Tickets are required for in-person attendance, and we have a limited number of them available, so please book early to secure your spot!
 
 ```{button-link} https://konfhub.com/scipy-india-2026
 :color: primary
@@ -31,7 +31,7 @@ By buying a ticket, you hereby agree to our [terms and conditions](terms). In sh
 
 Applicable Goods and Services Tax (GST) and KonfHub's platform fees are added at checkout.
 
-Early bird tickets are **sold out**. Regular prices apply until 8th December, and late bird prices from 9th to 18th December, subject to availability. We may also sell a limited number of on-the-spot tickets at the venue on each day, for that day only, if seats remain. This is not guaranteed, so please do not rely on it. On-the-spot tickets do not include lunch or a conference T-shirt.
+Early bird tickets are **sold out**, and since 9th December, so are all tickets for the workshop day and for both days. Regular prices ended on 8th December. Late bird prices apply to conference day tickets until 18th December, subject to availability. We may also sell a limited number of on-the-spot tickets at the venue on each day, for that day only, if seats remain. This is not guaranteed, so please do not rely on it. On-the-spot tickets do not include lunch or a conference T-shirt.
 
 - **Student:** if you are a student, please pick the student ticket. You will need to show a valid student ID at the registration desk.
 - **Corporate:** if your attendance is supported by your institution or company, please sign up for a corporate ticket at slightly higher pricing. This helps us keep the conference accessible to students, independent researchers, and those from underrepresented groups.
