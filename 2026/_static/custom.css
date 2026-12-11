@@ -497,7 +497,8 @@ html[data-theme="dark"] .bd-content .sci-btn-sponsor {
   white-space: nowrap;
 }
 
-.sci-nav-tickets:hover {
+a.sci-nav-tickets:hover,
+a.sci-nav-tickets:visited:hover {
   background: var(--pst-color-primary-highlight, var(--pst-color-primary));
   color: var(--pst-color-primary-highlight-text, #fff);
   text-decoration: none;
