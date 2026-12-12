@@ -32,6 +32,9 @@
 # Rust Delhi x SciPy India meetup for August 2026
 /sci-py-rs https://sci-py-rs.scipy.in 301
 
+# Slides from our talks, hosted on GitHub Pages from the scipy-india/slides repository
+/slides https://scipy-india.github.io/slides/ 301
+
 # The 2026 call for proposals page moved from this site to pretalx
 
 /2026/cfp https://cfp.scipy.in/scipy-india-2026/cfp 301
@@ -69,6 +72,7 @@
 # Dynamic rules
 
 /sci-py-rs/* https://sci-py-rs.scipy.in/:splat 301
+/slides/* https://scipy-india.github.io/slides/:splat 301
 
 /events/2025/* /events/index.html 301
 /events/2026/* /events/index.html 301
