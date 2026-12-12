@@ -1,0 +1,1 @@
+.stagger .st{opacity:0;transform:translateY(10px)}.stagger.go .st{animation:st-in .5s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i, 0) * 70ms + .15s)}.stagger.print .st{animation:none;opacity:1;transform:none}@keyframes st-in{to{opacity:1;transform:none}}@media (prefers-reduced-motion: reduce){.stagger .st{opacity:1;transform:none}}

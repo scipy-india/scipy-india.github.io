@@ -1,0 +1,1 @@
+import{o as s,a as t,b as a,ad as o}from"./modules/vue-DlulINZC.js";import{_ as n,W as r}from"./index-DmxT66QU.js";const d={class:"slidev-layout brand-slide"},c={class:"brand-inner"},_={__name:"brand",setup(i){return r(),(e,l)=>(s(),t("div",d,[a("div",c,[o(e.$slots,"default",{},void 0,!0)])]))}},f=n(_,[["__scopeId","data-v-94fc8134"]]);export{f as I};

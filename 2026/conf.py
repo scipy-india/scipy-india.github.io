@@ -52,6 +52,7 @@ ogp_social_cards = {
 }
 
 html_static_path = ["_static"]
+html_extra_path = ["_extra"]
 _FLIPDOWN_CSS = "https://unpkg.com/flipdown@0.3.2/dist/flipdown.min.css"
 _FLIPDOWN_JS = "https://unpkg.com/flipdown@0.3.2/dist/flipdown.min.js"
 

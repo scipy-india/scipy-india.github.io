@@ -1,0 +1,1 @@
+import{d as o,o as n,a as r,ad as c,a5 as l,u as i,e as u}from"./modules/vue-DlulINZC.js";import{W as d,ac as m,a as p}from"./index-DmxT66QU.js";const S=o({__name:"Stagger",setup(_){d();const a=m(),{isPrintMode:e}=p(),s=u(()=>a.value||e.value);return(t,v)=>(n(),r("div",{class:l(["stagger",{go:s.value,print:i(e)}])},[c(t.$slots,"default")],2))}});export{S as _};
