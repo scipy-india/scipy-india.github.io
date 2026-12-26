@@ -107,11 +107,11 @@ We'd organised [meetups and booths](https://scipy.in/events/#past-events) before
 
 We hope to be back next year with an even bigger edition!
 
-## Recordings, coming soon...
+## Recordings, coming soon
 
 Session recordings will go up on our [YouTube channel](https://www.youtube.com/@scipy-india) soon, and we'll share them on our socials as they come out. Stay tuned!
 
-## Thank you, all of you!!
+## Thank you, all of you
 
 To every speaker, workshop instructor, poster presenter and attendee alike: thank you for spending your weekend with us.
 
