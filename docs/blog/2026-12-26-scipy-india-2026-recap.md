@@ -104,3 +104,23 @@ We hope everyone enjoyed it as much as we did... and going by the responses to o
 ## Running our biggest event yet
 
 We'd organised [meetups and booths](https://scipy.in/events/#past-events) before, albeit nothing close to a conference of this size, so a fair bit of it was learnt on the go. The biggest lesson? Just how much an event like this rests on its volunteers. We worked with a great little team of volunteers, who took care of registrations, merch and speaker intros, and pitched in ad-hoc on whatever came up across both days: Vivek Yadav, Shalini Sharma, Snigdha S, Murugan Santhosh, Kameshwaran B, Abhishek Sharma, Abel Abraham, Swayam Singh, Somsubhra and Yash. Abel and Swayam managed all of this while giving talks of their own too (as did Agriya, for that matter)!! We're very grateful to every one of them.
+
+We hope to be back next year with an even bigger edition!
+
+## Recordings, coming soon...
+
+Session recordings will go up on our [YouTube channel](https://www.youtube.com/@scipy-india) soon, and we'll share them on our socials as they come out. Stay tuned!
+
+## Thank you, all of you!!
+
+To every speaker, workshop instructor, poster presenter and attendee alike: thank you for spending your weekend with us.
+
+To our volunteers: none of this works without you, and you made it look easy.
+
+Thanks to IIT Madras for hosting us, to [our sponsors](https://scipy.in/2026/sponsor#current-sponsors) Quansight, M37Labs, Essentia.dev and OpenTeams, to FOSS United Foundation for the event grant, and to the Python Software Foundation, RSE Asia Association, JetBrains, pretalx and Afrost for backing us.
+
+A year ago, all we had was a devroom and a hunch. Now there's a conference behind us, and a community that has grown well past those first few calls. If you'd like to be part of whatever comes next (speaking, volunteering, or just hanging around), come say hi on [Zulip](https://zulip.scipy.in).
+
+See you at the next one (⚆_⚆)
+
+_This post was reviewed by [add your name here if you reviewed it]._
