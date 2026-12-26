@@ -34,3 +34,36 @@ All of this ran in parallel with the conference work itself. We secured our venu
 ## Day 1, 19 December: workshops
 
 Workshops ran on the 19th, in three rooms at the Department of Physics, and the tickets sold out ahead of the day (?!). Full abstracts are on the [programme page](https://scipy.in/2026/programme/) (we sent each workshop's prerequisites and setup steps to attendees ahead of the day).
+
+<table class="schedule-table">
+<thead>
+<tr><th>Room</th><th>Morning</th><th>Afternoon</th></tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>210</strong></td>
+<td colspan="2"><strong>Microwave Image Processing: SAR images, from Sentinel-1 to NISAR</strong> (invited workshop, in two parts)<br><small>Shubham Sharma, Julia White, Alex Lewandowski</small></td>
+</tr>
+<tr>
+<td><strong>310</strong></td>
+<td><strong>Asking "What If?": Hands-on Causal Analysis with pgmpy</strong><br><small>9:00 AM, Ankur Ankan</small></td>
+<td><strong>From Sliders to Custom Widgets: Interactive Science in Jupyter</strong><br><small>1:00 PM, Darshan Kumar Paudyal, Anuj Kumar Singh</small></td>
+</tr>
+<tr>
+<td><strong>226</strong></td>
+<td><strong>Using LoRA-Tuned Teachers to Create Training Data for Edge-Ready Models</strong><br><small>9:30 AM, Vivek Mittal, Karan Singh</small></td>
+<td><strong>Build, Automate &amp; Secure: IoT with CircuitPython</strong><br><small>1:30 PM, Gajendra Deshpande, Prakash Karekar</small></td>
+</tr>
+<tr class="break">
+<td colspan="3">Lunch: 12:00 PM for Rooms 210 and 310, 12:30 PM for Room 226</td>
+</tr>
+</tbody>
+</table>
+
+Our [invited workshop](https://asf.alaska.edu/trainings/asf-sar-workshop-at-scipy-india-2026/) was a collaboration with the Alaska Satellite Facility (ASF), with [Julia White](https://www.linkedin.com/in/julia-white-6a80102a5/) and [Alex Lewandowski](https://www.linkedin.com/in/alex-lewandowski-22321916/) from ASF teaching it alongside our own Shubham Sharma, in two parts on either side of lunch. Over the day, it went from what SAR data even is to picking the right satellite for a problem and working with it in Python.
+
+The other two rooms each had a morning and an afternoon session. You could learn pgmpy from the person who started it (Ankur maintains it!), build widgets with Darshan and Anuj, who both work on Jupyter and sit on the Jupyter Frontends council, work on edge-ready models with Vivek and Karan from Aftershoot, or get hands-on with CircuitPython boards with Gajendra and Prakash (many of you will know Gajendra from PyCon India!!).
+
+## Day 2, 20 December: keynotes, talks and posters
+
+On the 20th, we moved to the IC&SR building, with two tracks running side by side in its two auditoriums (the campus deer got their fair share of photos on the walk over, and Chennai's December weather was kind to us too!).
