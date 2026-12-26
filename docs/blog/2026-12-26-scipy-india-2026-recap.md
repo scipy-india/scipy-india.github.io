@@ -67,3 +67,40 @@ The other two rooms each had a morning and an afternoon session. You could learn
 ## Day 2, 20 December: keynotes, talks and posters
 
 On the 20th, we moved to the IC&SR building, with two tracks running side by side in its two auditoriums (the campus deer got their fair share of photos on the walk over, and Chennai's December weather was kind to us too!).
+
+<table class="schedule-table">
+<thead>
+<tr><th>Time</th><th>Hall 1: T.T. Jagannathan Auditorium</th><th>Hall 2: A.M.M. Arunachalam Auditorium</th></tr>
+</thead>
+<tbody>
+<tr class="keynote"><td>9:15 AM</td><td colspan="2"><strong>Keynote: 18 years of SciPy: Building Trust, Community, and Open Source in the Age of AI</strong><br><small>Dharhas Pothina</small></td></tr>
+<tr class="break"><td>10:00 AM</td><td colspan="2">Tea and coffee</td></tr>
+<tr><td>10:10 AM</td><td>Bridging Variational Priors and Deep Networks<br><small>G Pavithra</small></td><td>cppjit: Accelerating Python using C++<br><small>Vipul Cariappa, Aaron Jomy</small></td></tr>
+<tr><td>10:45 AM</td><td>Inside NumPy's <code>np.bitwise_count</code><br><small>Ganesh Kathiresan</small></td><td>Train in Your Tab: PyTorch, JAX and ML Compilers in the Browser<br><small>Anutosh Bhat</small></td></tr>
+<tr><td>11:20 AM</td><td>Research behind the walls: democratising access to Indian research<br><small>Lakshmanan Nataraj, Sahas Vivek</small></td><td>What Do Neural Networks Learn About Fluid Flow?<br><small>Abel George Abraham</small></td></tr>
+<tr class="keynote"><td>11:55 AM</td><td colspan="2"><strong>Keynote: Beyond Deep Learning: JAX as a Scientific Computing Engine</strong><br><small>Usha Rengaraju</small></td></tr>
+<tr class="break"><td>12:40 PM</td><td colspan="2">Lunch and group picture</td></tr>
+<tr class="keynote"><td>1:30 PM</td><td colspan="2"><strong>Keynote: Towards Predictive Geoinformatics: SciPy-FOSS4G Synergies</strong><br><small>Venkatesh Raghavan</small></td></tr>
+<tr><td>2:20 PM</td><td>National surveys of India for one and all<br><small>Saket Choudhary</small></td><td>wgblas: A BLAS library on WebGPU<br><small>Manit Roy</small></td></tr>
+<tr><td>2:55 PM</td><td>Mirror, Mirror on the Wall: Inside LLM Text Watermarking<br><small>Stuti Jain, Palak Jain</small></td><td>Lazy Is Fast: Registries and Scoped Caches for Feature Pipelines<br><small>Sharat Gujamagadi</small></td></tr>
+<tr><td>3:30 PM</td><td>Beyond the First Minimum: Molecular Structure Search with PyAR<br><small>Anoop Ayyappan</small></td><td>eSim: Open-Source Electronic Design Automation with Python and SciPy<br><small>Sumanto Kar, Varadharam R S</small></td></tr>
+<tr class="break"><td>4:00 PM</td><td colspan="2">Tea and coffee</td></tr>
+<tr><td>4:10 PM</td><td>Compiling Guardrails: LLM Safety Checks with <code>torch.compile</code><br><small>Aheli Poddar, Arkadip Maitra</small></td><td>Aboard the Ship of Theseus: SciPy's voyage to WebAssembly<br><small>Agriya Khetarpal</small></td></tr>
+<tr><td>4:45 PM</td><td>NumPy-QuadDType: 128-bit floats for NumPy<br><small>Swayam Singh</small></td><td>Rethinking Scientific Computing with Python at Scale: 100 Million Cells with CyteArc<br><small>Gautam Ahuja</small></td></tr>
+<tr><td>5:30 PM</td><td colspan="2"><strong>Closing remarks, then the poster session</strong></td></tr>
+</tbody>
+</table>
+
+Our first keynoter was Dharhas Pothina, and it was a homecoming of sorts: he did his BTech in Aerospace Engineering right here at IIT Madras. People had quite a few questions after his talk (you'll spot that in the recording too), and plenty of them caught up with him later in the day too. Usha's keynote took JAX past deep learning and into scientific computing, and after lunch, Prof. Raghavan ("Venka" to many) took us through where SciPy and the FOSS4G community meet. It left a few of us wondering what a SciPy for Asia at large could look like (one for another day, perhaps!).
+
+Two of the talks were on NumPy itself. Ganesh, who has contributed to NumPy since 2020, took us through the 27 months, two pull requests and 77 review comments it took to get `np.bitwise_count` merged, and why a change to something as core as NumPy needs that much back and forth (worth remembering these days, when plenty of people want their changes in by yesterday). Swayam spoke about numpy-quaddtype, which brings 128-bit floats to NumPy, and Agriya talked about SciPy's voyage to WebAssembly.
+
+Looking back at the programme as a whole, we're quite proud of how much of our call for proposals it ended up covering: scientific computing in the sciences and engineering, numerical and visualisation tools, AI and machine learning, high-performance computing, and maintainers talking about the tools so many of us use every day. Getting a lineup this varied, with talks this good, made all the time and effort we put into reviewing worth it.
+
+Our poster selections were up through the day and drew people in between talks, and they also had a dedicated slot at 5:30 PM, with plenty of conversations going on around each one.
+
+We hope everyone enjoyed it as much as we did... and going by the responses to our post-event feedback form (which Srihari may have nudged all of you about a few too many times, ha), it seems a lot of you did!!
+
+## Running our biggest event yet
+
+We'd organised [meetups and booths](https://scipy.in/events/#past-events) before, albeit nothing close to a conference of this size, so a fair bit of it was learnt on the go. The biggest lesson? Just how much an event like this rests on its volunteers. We worked with a great little team of volunteers, who took care of registrations, merch and speaker intros, and pitched in ad-hoc on whatever came up across both days: Vivek Yadav, Shalini Sharma, Snigdha S, Murugan Santhosh, Kameshwaran B, Abhishek Sharma, Abel Abraham, Swayam Singh, Somsubhra and Yash. Abel and Swayam managed all of this while giving talks of their own too (as did Agriya, for that matter)!! We're very grateful to every one of them.
