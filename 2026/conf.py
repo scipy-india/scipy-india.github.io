@@ -33,7 +33,12 @@ extensions = [
     "sphinx_copybutton",
     "sphinx_togglebutton",
     "sphinxext.opengraph",
+    "sphinx_sitemap",
 ]
+
+# Sitemap at /2026/sitemap.xml. Search and index pages are not worth crawling.
+sitemap_url_scheme = "{link}"
+sitemap_excludes = ["search.html", "genindex.html"]
 
 # Link previews
 ogp_site_url = site_baseurl
@@ -245,6 +250,19 @@ def _prefer_html_meta_description():
     opengraph.get_description = get_description
 
 
+# Cloudflare Pages redirects /page.html to /page, so list the clean URLs in
+# the sitemap instead of making crawlers follow a redirect for every page.
+def _clean_sitemap_urls(app, exception):
+    from pathlib import Path
+
+    sitemap = Path(app.outdir) / app.config.sitemap_filename
+    if exception or not sitemap.exists():
+        return
+    text = sitemap.read_text().replace("index.html</loc>", "</loc>")
+    sitemap.write_text(text.replace(".html</loc>", "</loc>"))
+
+
 def setup(app):
     app.connect("doctree-resolved", _buttons_open_in_new_tab)
     _prefer_html_meta_description()
+    app.connect("build-finished", _clean_sitemap_urls, priority=900)

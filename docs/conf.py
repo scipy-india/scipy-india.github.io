@@ -39,6 +39,7 @@ extensions = [
     "past_editions_list",
     "events_feed",
     "sphinxext.opengraph",
+    "sphinx_sitemap",
 ]
 
 # Link previews. The card images live in the 2026 site's _static folder.
@@ -50,6 +51,10 @@ ogp_social_cards = {
     "image_mini": "../2026/_static/_social-card-blank.png",
     "line_color": "#2b55a1",
 }
+
+# Sitemap at /sitemap.xml. Search and index pages are not worth crawling.
+sitemap_url_scheme = "{link}"
+sitemap_excludes = ["search.html", "genindex.html"]
 
 html_context = {
     "past_editions": [
@@ -230,6 +235,18 @@ def _add_post_descriptions(app, _pagename, _templatename, context, _doctree):
     }
 
 
+# Cloudflare Pages redirects /page.html to /page, so list the clean URLs in
+# the sitemap instead of making crawlers follow a redirect for every page.
+def _clean_sitemap_urls(app, exception):
+    from pathlib import Path
+
+    sitemap = Path(app.outdir) / app.config.sitemap_filename
+    if exception or not sitemap.exists():
+        return
+    text = sitemap.read_text().replace("index.html</loc>", "</loc>")
+    sitemap.write_text(text.replace(".html</loc>", "</loc>"))
+
+
 # Our blog posts open with a byline, so a link preview built from the first
 # paragraph shows the authors' names. Use the post's front matter description.
 _page_description = {"text": ""}
@@ -259,4 +276,5 @@ def _prefer_front_matter_description():
 def setup(app):
     app.connect("html-page-context", _add_post_descriptions)
     app.connect("html-page-context", _remember_page_description, priority=400)
+    app.connect("build-finished", _clean_sitemap_urls, priority=900)
     _prefer_front_matter_description()
