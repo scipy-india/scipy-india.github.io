@@ -19,6 +19,14 @@ html_title = "SciPy India"
 copyright = "2026, The SciPy India team"
 author = "The SciPy India team"
 
+html_baseurl = "https://scipy.in/"
+
+# Cloudflare Pages handling
+site_baseurl = html_baseurl
+_cf_url = os.environ.get("CF_PAGES_URL")
+if _cf_url and os.environ.get("CF_PAGES_BRANCH") != "main":
+    site_baseurl = f"{_cf_url.rstrip('/')}/"
+
 html_theme = "pydata_sphinx_theme"
 
 extensions = [
@@ -30,7 +38,18 @@ extensions = [
     "blog_post_grid",
     "past_editions_list",
     "events_feed",
+    "sphinxext.opengraph",
 ]
+
+# Link previews. The card images live in the 2026 site's _static folder.
+ogp_site_url = site_baseurl
+ogp_site_name = "SciPy India"
+ogp_type = "website"
+ogp_social_cards = {
+    "image": "../2026/_static/logo.png",
+    "image_mini": "../2026/_static/_social-card-blank.png",
+    "line_color": "#2b55a1",
+}
 
 html_context = {
     "past_editions": [
@@ -211,5 +230,33 @@ def _add_post_descriptions(app, _pagename, _templatename, context, _doctree):
     }
 
 
+# Our blog posts open with a byline, so a link preview built from the first
+# paragraph shows the authors' names. Use the post's front matter description.
+_page_description = {"text": ""}
+
+
+def _remember_page_description(app, pagename, _templatename, _context, _doctree):
+    _page_description["text"] = app.env.metadata.get(pagename, {}).get("description", "")
+
+
+def _prefer_front_matter_description():
+    import sphinxext.opengraph as opengraph
+
+    if getattr(opengraph.get_description, "_uses_front_matter", False):
+        return
+
+    walk_the_page_body = opengraph.get_description
+
+    def get_description(doctree, description_length, known_titles=frozenset()):
+        return _page_description["text"] or walk_the_page_body(
+            doctree, description_length, known_titles
+        )
+
+    get_description._uses_front_matter = True
+    opengraph.get_description = get_description
+
+
 def setup(app):
     app.connect("html-page-context", _add_post_descriptions)
+    app.connect("html-page-context", _remember_page_description, priority=400)
+    _prefer_front_matter_description()
