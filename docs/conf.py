@@ -42,15 +42,14 @@ extensions = [
     "sphinx_sitemap",
 ]
 
-# Link previews. The card images live in the 2026 site's _static folder.
+# Link previews. Every page uses the card in _static/social, and a post can
+# set its own with "og:image: _static/social/<post>.jpg" in its front matter.
 ogp_site_url = site_baseurl
 ogp_site_name = "SciPy India"
 ogp_type = "website"
-ogp_social_cards = {
-    "image": "../2026/_static/logo.png",
-    "image_mini": "../2026/_static/_social-card-blank.png",
-    "line_color": "#2b55a1",
-}
+ogp_image = "_static/social/scipy-india.png"
+ogp_image_alt = "SciPy India"
+ogp_custom_meta_tags = ['<meta name="twitter:card" content="summary_large_image" />']
 
 # Sitemap at /sitemap.xml. Search and index pages are not worth crawling.
 sitemap_url_scheme = "{link}"
