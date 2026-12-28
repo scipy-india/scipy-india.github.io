@@ -16,6 +16,7 @@ dependencies = [
     "matplotlib>=3.8",
     "sphinx-autobuild",
     "pyyaml>=6",
+    "sphinx-sitemap>=2.9.1",
 ]
 
 [dependency-groups]

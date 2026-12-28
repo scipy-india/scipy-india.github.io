@@ -5,6 +5,8 @@ author: Srihari Thyagarajan
 category: Events
 tags: [indiafoss, booth, bengaluru, scipy-india-2026]
 description: Two days at the SciPy India community booth at IndiaFOSS 2026, talking to people about the community and our conference at IIT Madras in December.
+og:image: _static/social/2026-indiafoss-community-booth.jpg
+og:image:alt: People gathered around the SciPy India booth at IndiaFOSS 2026
 ---
 
 # IndiaFOSS 2026 | Community booth

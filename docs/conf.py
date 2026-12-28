@@ -19,6 +19,14 @@ html_title = "SciPy India"
 copyright = "2026, The SciPy India team"
 author = "The SciPy India team"
 
+html_baseurl = "https://scipy.in/"
+
+# Cloudflare Pages handling
+site_baseurl = html_baseurl
+_cf_url = os.environ.get("CF_PAGES_URL")
+if _cf_url and os.environ.get("CF_PAGES_BRANCH") != "main":
+    site_baseurl = f"{_cf_url.rstrip('/')}/"
+
 html_theme = "pydata_sphinx_theme"
 
 extensions = [
@@ -30,7 +38,22 @@ extensions = [
     "blog_post_grid",
     "past_editions_list",
     "events_feed",
+    "sphinxext.opengraph",
+    "sphinx_sitemap",
 ]
+
+# Link previews. Every page uses the card in _static/social, and a post can
+# set its own with "og:image: _static/social/<post>.jpg" in its front matter.
+ogp_site_url = site_baseurl
+ogp_site_name = "SciPy India"
+ogp_type = "website"
+ogp_image = "_static/social/scipy-india.png"
+ogp_image_alt = "SciPy India"
+ogp_custom_meta_tags = ['<meta name="twitter:card" content="summary_large_image" />']
+
+# Sitemap at /sitemap.xml. Search and index pages are not worth crawling.
+sitemap_url_scheme = "{link}"
+sitemap_excludes = ["search.html", "genindex.html"]
 
 html_context = {
     "past_editions": [
@@ -211,5 +234,46 @@ def _add_post_descriptions(app, _pagename, _templatename, context, _doctree):
     }
 
 
+# Cloudflare Pages redirects /page.html to /page, so list the clean URLs in
+# the sitemap instead of making crawlers follow a redirect for every page.
+def _clean_sitemap_urls(app, exception):
+    from pathlib import Path
+
+    sitemap = Path(app.outdir) / app.config.sitemap_filename
+    if exception or not sitemap.exists():
+        return
+    text = sitemap.read_text().replace("index.html</loc>", "</loc>")
+    sitemap.write_text(text.replace(".html</loc>", "</loc>"))
+
+
+# Our blog posts open with a byline, so a link preview built from the first
+# paragraph shows the authors' names. Use the post's front matter description.
+_page_description = {"text": ""}
+
+
+def _remember_page_description(app, pagename, _templatename, _context, _doctree):
+    _page_description["text"] = app.env.metadata.get(pagename, {}).get("description", "")
+
+
+def _prefer_front_matter_description():
+    import sphinxext.opengraph as opengraph
+
+    if getattr(opengraph.get_description, "_uses_front_matter", False):
+        return
+
+    walk_the_page_body = opengraph.get_description
+
+    def get_description(doctree, description_length, known_titles=frozenset()):
+        return _page_description["text"] or walk_the_page_body(
+            doctree, description_length, known_titles
+        )
+
+    get_description._uses_front_matter = True
+    opengraph.get_description = get_description
+
+
 def setup(app):
     app.connect("html-page-context", _add_post_descriptions)
+    app.connect("html-page-context", _remember_page_description, priority=400)
+    app.connect("build-finished", _clean_sitemap_urls, priority=900)
+    _prefer_front_matter_description()
