@@ -5,6 +5,8 @@ author: Srihari Thyagarajan, Agriya Khetarpal
 category: Debrief
 tags: [scipy-india-2026, conference, iit-madras, chennai]
 description: SciPy India's conference came back for its fourteenth edition, with a day of workshops and a day of keynotes and talks at IIT Madras. Here's our recap of both days, the year of community building that got us there, and the people who made it happen.
+og:image: _static/social/2026-12-26-scipy-india-2026-recap.jpg
+og:image:alt: The SciPy India 2026 attendees and team in the T.T. Jagannathan Auditorium at IIT Madras
 ---
 
 # SciPy India 2026 | Conference recap
