@@ -13,6 +13,8 @@ og:image:alt: The SciPy India 2026 attendees and team in the T.T. Jagannathan Au
 
 _Srihari Thyagarajan_, _Agriya Khetarpal_
 
+_Many thanks to the reviewers of this post for their editorial feedback and proofreading._
+
 We're so glad to finally be writing this one! A little over a year ago, SciPy India was [a handful of us](https://scipy.in/2026/team) running online community calls and keeping the community going. On 19th–20th December 2026, we brought the conference back for its fourteenth edition at [IIT Madras](https://scipy.in/2026/venue) in Chennai (the first edition since 2021!).
 
 Below is how it all came together, and what the two days looked like from where we stood. But first, a carousel of pictures to browse through:
@@ -23,9 +25,9 @@ _These are from the A/V team that covered both days. Our volunteers and a few at
 
 ## From calls to a conference
 
-It all started at IndiaFOSS 2025 in Bengaluru, where a few of us, before we were even a team, [took part in the FOSS in Science devroom](https://scipy.in/blog/2025-09-21-indiafoss-science-devroom). The room was packed with people who cared about open source in science as much as we did (people filled every seat in the hall, and plenty more stood at the back right till the end!), and seeing that many like-minded folks in one place made us want to keep the momentum going.
+It all started with our [first community call](https://scipy.in/blog/2025-07-26-community-call-1) in July 2025, which Rahul, Aditi, Jaidev and Agriya had planned back in June. The calls were there to build momentum for something closer at hand, the [FOSS in Science devroom](https://scipy.in/blog/2025-09-21-indiafoss-science-devroom) at IndiaFOSS 2025 in Bengaluru, and we'd run two of them by the time it came around. A conference was a much farther-off goal back then.
 
-We kept that going online at first, which made sense for a community spread across the country and still finding its feet. Our [monthly community calls](https://youtube.com/playlist?list=PLOGilj110olw7y7pgXCka76Po5pSyv_eG&si=AJFWqqCXi5MABLNc) ran from July 2025 through the end of the year.
+The devroom was packed with people who cared about open source in science as much as we did (people filled every seat in the hall, and plenty more stood at the back right till the end!), and seeing that many like-minded folks in one place gave us the push to start meeting people offline too. The [community calls](https://youtube.com/playlist?list=PLOGilj110olw7y7pgXCka76Po5pSyv_eG&si=AJFWqqCXi5MABLNc) carried on online through the end of the year, which made sense for a community spread across the country and still finding its feet.
 
 In 2026, we pivoted to meeting people offline, and got a lot more bullish about it. The very first step was a collaboration with the BangPypers folks, a [joint meetup in Bengaluru](https://scipy.in/blog/2026-02-21-bangpypers-joint-meetup) in February. Shortly after came community booths at [PyConf Hyderabad](https://haleshot.github.io/posts/pyconf-hyd-experience) in March and [ChennaiFOSS](https://haleshot.github.io/posts/chennaifoss-2026-experience) in May. Part of the idea was to gauge interest in a full conference... and booth after booth, the answer was a pretty clear yes!! Last year we'd been at IndiaFOSS as part of a devroom; this year we came back with [a booth of our own](https://scipy.in/blog/2026-09-26-indiafoss-community-booth), this time to tell people about the conference.
 
@@ -62,7 +64,7 @@ Workshops ran on the 19th, in three rooms at the Department of Physics, and the 
 </tbody>
 </table>
 
-Our [invited workshop](https://asf.alaska.edu/trainings/asf-sar-workshop-at-scipy-india-2026/) was a collaboration with the Alaska Satellite Facility (ASF), with [Julia White](https://www.linkedin.com/in/julia-white-6a80102a5/) and [Alex Lewandowski](https://www.linkedin.com/in/alex-lewandowski-22321916/) teaching it alongside our own Shubham Sharma, in two parts on either side of lunch. Over the day, it went from an introduction to remote sensing to NISAR (NASA-ISRO Synthetic Aperture Radar) data and working with it in Python.
+Our [invited workshop](https://asf.alaska.edu/trainings/asf-sar-workshop-at-scipy-india-2026/) was a collaboration with the Alaska Satellite Facility (ASF), with [Julia White](https://www.linkedin.com/in/julia-white-6a80102a5/) and [Alex Lewandowski](https://www.linkedin.com/in/alex-lewandowski-22321916/) teaching it alongside our own Shubham Sharma, in two parts on either side of lunch. Over the day, it went from an introduction to remote sensing to NISAR (NASA-ISRO Synthetic Aperture Radar) data and working with it in Python. The [workshop materials](https://github.com/ASFOpenSARlab/SciPy_India_2026_ASF_SAR_Workshop_Cookbook) are on GitHub if you'd like to work through it yourself.
 
 The other two rooms each had a morning and an afternoon session. You could learn pgmpy from the person who started it (Ankur maintains it!), build widgets with Darshan and Anuj, who both work on Jupyter and sit on the Jupyter Frontends council, work on edge-ready models with Vivek and Karan from Aftershoot, or get hands-on with CircuitPython boards with Gajendra and Prakash (many of you will know Gajendra from PyCon India and BelPy!!).
 
@@ -95,11 +97,25 @@ On the 20th, we moved to the IC&SR building, with two tracks running side by sid
 
 Our first keynoter was Dharhas Pothina, and it was a homecoming of sorts: he did his BTech in Aerospace Engineering right here at IIT Madras. People had quite a few questions after his talk (you'll spot that in the recording too), and plenty of them caught up with him later in the day too. Usha's keynote took JAX past deep learning and into scientific computing, and after lunch, Prof. Raghavan ("Venka" to many) took us through where SciPy and the FOSS4G community meet. It left a few of us wondering what a SciPy for Asia at large could look like (one for another day, perhaps!).
 
-Two of the talks were on NumPy itself. Ganesh, who has contributed to NumPy since 2020, took us through the 27 months, two pull requests and 77 review comments it took to get `np.bitwise_count` merged, and why a change to something as core as NumPy needs that much back and forth (worth remembering these days, when plenty of people want their changes in by yesterday). Swayam spoke about numpy-quaddtype, which brings 128-bit floats to NumPy, and Agriya talked about SciPy's voyage to WebAssembly.
+Two of the talks were on NumPy itself. Ganesh, who has contributed to NumPy since 2020, took us through the 27 months, two pull requests and 77 review comments it took to get `np.bitwise_count` merged, and why a change to something as core as NumPy needs that much back and forth (worth remembering these days, when plenty of people want their changes in by yesterday). Swayam spoke about [numpy-quaddtype](https://cfp.scipy.in/scipy-india-2026/talk/GUCU8Z/), a 128-bit float type that gives you the same precision on every machine, unlike `longdouble`, which changes from one platform to the next.
+
+The browser came up more than once. Agriya walked through how many hands it took to get SciPy running in [WebAssembly](https://cfp.scipy.in/scipy-india-2026/talk/VEQMKF/) through Pyodide, Anutosh trained PyTorch and JAX models inside a [browser tab](https://cfp.scipy.in/scipy-india-2026/talk/BHGSSW/) with JupyterLite and WebGPU, and Manit showed [wgblas](https://cfp.scipy.in/scipy-india-2026/talk/NAJNPM/), his take on a BLAS library for WebGPU. On the performance side, Vipul and Aaron showed [cppjit](https://cfp.scipy.in/scipy-india-2026/talk/DALAKL/), which writes the glue code for calling C++ from Python so you don't have to, and Sharat showed how registries and [scoped caches](https://cfp.scipy.in/scipy-india-2026/talk/PFKPKM/) kept a wafer-inspection feature pipeline fast as its list of features kept growing.
+
+Plenty of talks came straight from the sciences. Pavithra brought classical convex regularisation into deep networks for [image deblurring](https://cfp.scipy.in/scipy-india-2026/talk/BWJMQD/), Abel looked at what autoencoders learn when they compress [fluid-flow](https://cfp.scipy.in/scipy-india-2026/talk/3SFJ9A/) simulations, and Anoop showed how [PyAR](https://cfp.scipy.in/scipy-india-2026/talk/JKYYKX/) searches for molecular structures past the first energy minimum, with water clusters as the example. Sumanto and Varadharam paired [eSim](https://cfp.scipy.in/scipy-india-2026/talk/XG3MFJ/), the open-source EDA tool from FOSSEE at IIT Bombay, with NumPy and SciPy for circuit design, and Gautam showed how [CyteArc](https://cfp.scipy.in/scipy-india-2026/talk/FEYNJM/) works with 100 million cells without needing a full local copy of the data.
+
+A few talks looked at data and AI out in the world. Saket made India's [national surveys](https://cfp.scipy.in/scipy-india-2026/talk/38YBSW/) something you can analyse on a laptop, Lakshmanan and Sahas showed [SARAL AI](https://cfp.scipy.in/scipy-india-2026/talk/RCC8MK/), which turns Indian research papers into reels, videos and podcasts for people outside the field, Stuti and Palak built an LLM [text watermark](https://cfp.scipy.in/scipy-india-2026/talk/YRTSN8/) and then tried their best to break it, and Aheli and Arkadip ran LLM [safety checks](https://cfp.scipy.in/scipy-india-2026/talk/YBSBSG/) inside the model's compiled forward pass with `torch.compile`.
 
 Looking back at the programme as a whole, we're quite proud of how much of our call for proposals it ended up covering: scientific computing in the sciences and engineering, numerical and visualisation tools, AI and machine learning, high-performance computing, and maintainers talking about the tools so many of us use every day. Getting a lineup this varied, with talks this good, made all the time and effort we put into reviewing worth it.
 
-Posters from our poster presenters were up through the day and drew people in between talks, and they also had a dedicated slot at 5:30 PM, with plenty of conversations going on around each one.
+Our seven posters were up through the day and drew people in between talks, and they also had a dedicated slot at 5:30 PM, with plenty of conversations going on around each one:
+
+- Ahanaf Aziz built an open Python model of what orbital AI [data centres](https://cfp.scipy.in/scipy-india-2026/talk/PKHTFM/) would cost in mass, money and night sky.
+- Aryaman Bahl and Tanisha Pal tested [topological claims](https://cfp.scipy.in/scipy-india-2026/talk/ZAYDXA/) in single-cell perturbation data.
+- Neegar Naushaba Iqbal presented [Rutuja](https://cfp.scipy.in/scipy-india-2026/talk/EW3NK8/), an R package for robust inference in climate–health modelling.
+- GiGi Koneti went inside [Neural-LAM](https://cfp.scipy.in/scipy-india-2026/talk/VK7DMX/), which uses graph neural networks for high-resolution weather prediction.
+- Piyush Panwar and Anup Sharma explored inference-time techniques for [child speech](https://cfp.scipy.in/scipy-india-2026/talk/JDQUPR/) recognition.
+- Saswat Susmoy used [reservoir computing](https://cfp.scipy.in/scipy-india-2026/talk/TQTNFZ/) on scientific time series, training only the readout.
+- Aniket Singh Yadav took napari's [type hints](https://cfp.scipy.in/scipy-india-2026/talk/MM8KFC/) from `Any` to certainty.
 
 We hope everyone enjoyed it as much as we did... and going by the responses to our post-event feedback form (which Srihari may have nudged all of you about a few too many times, ha), it seems a lot of you did!!
 
@@ -124,5 +140,3 @@ Thanks to IIT Madras for hosting us, to [our sponsors](https://scipy.in/2026/spo
 A year ago, all we had was a devroom and a hunch. Now there's a conference behind us, and a community that has grown well past those first few calls. If you'd like to be part of whatever comes next (speaking, volunteering, or just hanging around), come say hi on [Zulip](https://zulip.scipy.in).
 
 See you at the next one (⚆_⚆)
-
-_This post was reviewed by [add your name here if you reviewed it]._
