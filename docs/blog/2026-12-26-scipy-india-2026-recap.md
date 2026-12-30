@@ -13,7 +13,7 @@ og:image:alt: The SciPy India 2026 attendees and team in the T.T. Jagannathan Au
 
 _Srihari Thyagarajan_, _Agriya Khetarpal_
 
-We're so glad to finally be writing this one!! A little over a year ago, SciPy India was [a handful of us](https://scipy.in/2026/team) running community calls and keeping the community going. On 19 and 20 December 2026, we were able to bring the conference back for its fourteenth edition, at [IIT Madras](https://scipy.in/2026/venue) in Chennai (the first edition since 2021!).
+We're so glad to finally be writing this one! A little over a year ago, SciPy India was [a handful of us](https://scipy.in/2026/team) running online community calls and keeping the community going. On 19th–20th December 2026, we brought the conference back for its fourteenth edition at [IIT Madras](https://scipy.in/2026/venue) in Chennai (the first edition since 2021!).
 
 Below is how it all came together, and what the two days looked like from where we stood. But first, a carousel of pictures to browse through:
 
@@ -62,9 +62,9 @@ Workshops ran on the 19th, in three rooms at the Department of Physics, and the 
 </tbody>
 </table>
 
-Our [invited workshop](https://asf.alaska.edu/trainings/asf-sar-workshop-at-scipy-india-2026/) was a collaboration with the Alaska Satellite Facility (ASF), with [Julia White](https://www.linkedin.com/in/julia-white-6a80102a5/) and [Alex Lewandowski](https://www.linkedin.com/in/alex-lewandowski-22321916/) from ASF teaching it alongside our own Shubham Sharma, in two parts on either side of lunch. Over the day, it went from what SAR data even is to picking the right satellite for a problem and working with it in Python.
+Our [invited workshop](https://asf.alaska.edu/trainings/asf-sar-workshop-at-scipy-india-2026/) was a collaboration with the Alaska Satellite Facility (ASF), with [Julia White](https://www.linkedin.com/in/julia-white-6a80102a5/) and [Alex Lewandowski](https://www.linkedin.com/in/alex-lewandowski-22321916/) teaching it alongside our own Shubham Sharma, in two parts on either side of lunch. Over the day, it went from an introduction to remote sensing to NISAR (NASA-ISRO Synthetic Aperture Radar) data and working with it in Python.
 
-The other two rooms each had a morning and an afternoon session. You could learn pgmpy from the person who started it (Ankur maintains it!), build widgets with Darshan and Anuj, who both work on Jupyter and sit on the Jupyter Frontends council, work on edge-ready models with Vivek and Karan from Aftershoot, or get hands-on with CircuitPython boards with Gajendra and Prakash (many of you will know Gajendra from PyCon India!!).
+The other two rooms each had a morning and an afternoon session. You could learn pgmpy from the person who started it (Ankur maintains it!), build widgets with Darshan and Anuj, who both work on Jupyter and sit on the Jupyter Frontends council, work on edge-ready models with Vivek and Karan from Aftershoot, or get hands-on with CircuitPython boards with Gajendra and Prakash (many of you will know Gajendra from PyCon India and BelPy!!).
 
 ## Day 2, 20 December: keynotes, talks and posters
 
@@ -99,15 +99,15 @@ Two of the talks were on NumPy itself. Ganesh, who has contributed to NumPy sinc
 
 Looking back at the programme as a whole, we're quite proud of how much of our call for proposals it ended up covering: scientific computing in the sciences and engineering, numerical and visualisation tools, AI and machine learning, high-performance computing, and maintainers talking about the tools so many of us use every day. Getting a lineup this varied, with talks this good, made all the time and effort we put into reviewing worth it.
 
-Our poster selections were up through the day and drew people in between talks, and they also had a dedicated slot at 5:30 PM, with plenty of conversations going on around each one.
+Posters from our poster presenters were up through the day and drew people in between talks, and they also had a dedicated slot at 5:30 PM, with plenty of conversations going on around each one.
 
 We hope everyone enjoyed it as much as we did... and going by the responses to our post-event feedback form (which Srihari may have nudged all of you about a few too many times, ha), it seems a lot of you did!!
 
 ## Running our biggest event yet
 
-We'd organised [meetups and booths](https://scipy.in/events/#past-events) before, albeit nothing close to a conference of this size, so a fair bit of it was learnt on the go. The biggest lesson? Just how much an event like this rests on its volunteers. We worked with a great little team of volunteers, who took care of registrations, merch and speaker intros, and pitched in ad-hoc on whatever came up across both days: Vivek Yadav, Shalini Sharma, Snigdha S, Murugan Santhosh, Kameshwaran B, Abhishek Sharma, Abel Abraham, Swayam Singh, Somsubhra and Yash. Abel and Swayam managed all of this while giving talks of their own too (as did Agriya, for that matter)!! We're very grateful to every one of them.
+We'd organised [meetups and booths](https://scipy.in/events/#past-events) before, albeit nothing close to a conference of this size, so a fair bit of it was learnt on the go. The biggest lesson? Just how much an event like this rests on its volunteers. We worked with a great little team of volunteers, who took care of registrations, merch and speaker intros, and pitched in ad hoc on whatever came up across both days: Vivek Yadav, Shalini Sharma, Snigdha S, Murugan Santhosh, Kameshwaran B, Abhishek Sharma, Abel Abraham, Swayam Singh, Somsubhra, and Yash. Abel and Swayam managed all of this while giving talks of their own too (as did Agriya, for that matter)! We're very grateful to every one of them.
 
-We hope to be back next year with an even bigger edition!
+We will be back next year, with an even bigger edition!
 
 ## Recordings, coming soon
 
@@ -119,7 +119,7 @@ To every speaker, workshop instructor, poster presenter and attendee alike: than
 
 To our volunteers: none of this works without you, and you made it look easy.
 
-Thanks to IIT Madras for hosting us, to [our sponsors](https://scipy.in/2026/sponsor#current-sponsors) Quansight, M37Labs, Essentia.dev and OpenTeams, to FOSS United Foundation for the event grant, and to the Python Software Foundation, RSE Asia Association, JetBrains, pretalx and Afrost for backing us.
+Thanks to IIT Madras for hosting us, to [our sponsors](https://scipy.in/2026/sponsor#current-sponsors) Quansight, M37Labs, Essentia.dev and OpenTeams, to the Python Software Foundation and the FOSS United Foundation for their event grants, to the RSE Asia Association and JetBrains as community partners, and to pretalx and AFROST for backing us as tooling and institutional sponsors, providing us with critical infrastructure and fiscal hosting support.
 
 A year ago, all we had was a devroom and a hunch. Now there's a conference behind us, and a community that has grown well past those first few calls. If you'd like to be part of whatever comes next (speaking, volunteering, or just hanging around), come say hi on [Zulip](https://zulip.scipy.in).
 
