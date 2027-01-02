@@ -255,3 +255,56 @@ html[data-theme="dark"] .bd-content .sci-team-grid .sd-card-img-top {
     height: 300px;
   }
 }
+
+/* Schedule tables in blog posts */
+table.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+}
+
+table.schedule-table th,
+table.schedule-table td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--pst-color-border);
+  vertical-align: top;
+  text-align: left;
+}
+
+table.schedule-table thead th {
+  border-bottom: 2px solid var(--pst-color-primary);
+}
+
+table.schedule-table td:first-child {
+  white-space: nowrap;
+}
+
+table.schedule-table small {
+  color: var(--pst-color-text-muted);
+}
+
+/* Dotted divider between the two parallel columns (tracks or sessions) */
+table.schedule-table th:nth-child(3),
+table.schedule-table td:nth-child(3) {
+  border-left: 2px dotted var(--pst-color-border);
+}
+
+table.schedule-table tr.keynote td {
+  background: color-mix(in srgb, var(--pst-color-primary), transparent 88%);
+}
+
+table.schedule-table tr.keynote td:first-child {
+  box-shadow: inset 3px 0 0 var(--pst-color-primary);
+  font-weight: 600;
+}
+
+table.schedule-table tr.keynote strong {
+  color: var(--pst-color-primary);
+}
+
+table.schedule-table tr.break td {
+  background: var(--pst-color-surface);
+  color: var(--pst-color-text-muted);
+  font-size: 0.9em;
+  font-style: italic;
+}
